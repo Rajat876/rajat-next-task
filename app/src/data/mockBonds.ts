@@ -1,0 +1,48 @@
+import type { Bond } from "../../types";
+
+export const mockBonds: Bond[] = [
+  {
+    id: "1",
+    securityName: { title: "ABC Infrastructure Ltd", subtitle: "Series A - Senior Secured" },
+    isin: "INE123A01016",
+    bondType: "Corporate",
+    coupon: 7.25,
+    investmentAmount: 1500000,
+    quantity: 150,
+    interestFrequency: "Quarterly",
+    maturityDate: "2028-11-15",
+  },
+  {
+    id: "2",
+    securityName: { title: "State PSU Bonds", subtitle: "Tranche 2025" },
+    isin: "INE456B02018",
+    bondType: "PSU",
+    coupon: 6.5,
+    investmentAmount: 2500000,
+    quantity: 250,
+    interestFrequency: "Semi-Annual",
+    maturityDate: "2025-06-30",
+  },
+  {
+    id: "3",
+    securityName: { title: "National Savings", subtitle: "Govt. Bond" },
+    isin: "INE789C03019",
+    bondType: "Government",
+    coupon: 5.5,
+    investmentAmount: 100000,
+    quantity: 10,
+    interestFrequency: "Annually",
+    maturityDate: "2030-01-01",
+  },
+  {
+    id: "4",
+    securityName: { title: "XYZ Municipal Fund", subtitle: "Local Muni Bond" },
+    isin: "INE333D04010",
+    bondType: "Municipal",
+    coupon: 8.0,
+    investmentAmount: 500000,
+    quantity: 50,
+    interestFrequency: "Quarterly",
+    maturityDate: "2027-09-15",
+  },
+];

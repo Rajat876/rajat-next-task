@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.main-div-topbar {
+    border-bottom: 3px solid #cdcdcd24;
+    padding-bottom: 8px;
+}
+
+button.tabs-class{
+    font-size: 15px;
+    font-weight: 500;
+    font-family: system-ui;
+    color: #666666;
+}
+
+.my-port {
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: #000000;
+}
+
+button.active-tab {
+    color: #002C59;
+    border-bottom: 3px solid;
+    padding-bottom: 10px;
+    margin-bottom: -10px;
+}
+.hover-tab:hover {
+  color: #002C59;
+    border-bottom: 3px solid;
+    padding-bottom: 10px;
+    margin-bottom: -10px;
+}
+
+.add-button {
+    color: #EF4822;
+    font-size: 15px;
+    font-family: system-ui;
+    font-weight: 700;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.plus {
+    background: #EF4822;
+    border-radius: 5px;
+    color: white;
+    display: inline-flex;
+    width: 26px;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    height: 26px;
+    padding-bottom: 5px;
+}
+
+.social-icon {
+    color: #0C4580;
+}
+
+.user-name {
+    font-size: 16px;
+    color: #0c4580;
+}
+
+
+p.title- {
+    color: #666666;
+    font-family: sans-serif;
+    font-weight: 500;
+    margin-bottom: -25px;
+    margin-left: 9em;
+}
+
+.button-css {
+    border: 1.5px solid #8080802e;
+    padding: 8px 5px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.table-head {
+    background: #F7F7F7;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Geist';
+}
+
+.button-type span{
+  padding: 6px 18px;
+    font-size: 14px;
+    border-radius: 10px;
+    background-color: #775DD0;
+    color: white;
+}
+
+.button-type .red{
+    background-color: #FF4560 !important;
+}
+
+.buy-btn {
+    border: 1px solid #0C4580;
+    color: #0C4580;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+    font-family: system-ui;
+    font-weight: 500;
+}
+
+.sell-btn {
+    border-color: #FF4560;
+    color: #FF4560;
+}
+
+button.add-button:hover {
+    background-color: #ef4822;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 10px;
+}
+
+.svg-img {
+    background: white;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+}
