@@ -11,6 +11,9 @@ function formatINR(value: number) {
 type Row = {
   id: number;
   name: string;
+  title?: string;
+  isinNo?: string;
+  type?: string;
   quantity?: number;
   price?: string;
   value?: string;

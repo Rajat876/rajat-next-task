@@ -11,11 +11,15 @@ function formatINR(value: number) {
 type Row = {
   id: number;
   name: string;
+  title?: string;
+  isinNo?: string;
+  type?: string;
   quantity?: number;
   price?: string;
   value?: string;
   yield?: string;
 };
+
 
 export default function BondTable({ rows }: { rows?: Row[] }) {
   const data: Row[] = Array.isArray(rows)
@@ -73,7 +77,7 @@ export default function BondTable({ rows }: { rows?: Row[] }) {
                   {/* <Badge label={b.type} variant={b.type === "Corporate" ? "purple" : b.type === "PSU" ? "red" : "gray"} /> */}
                   <span className={b.type === "Corporate" ? "purple" : b.type === "PSU" ? "red" : "gray"}>{b.type}</span>
                 </td>
-                <td className="px-4 py-4 align-top">{b.yield}%</td>
+                <td className="px-4 py-4 align-top">{b.yield}</td>
                 <td className="px-4 py-4 align-top">{formatINR(b.quantity ?? 0)}</td>
                 <td className="px-4 py-4 align-top">{b.quantity}</td>
                 <td className="px-4 py-4 align-top">{b.price}</td>
